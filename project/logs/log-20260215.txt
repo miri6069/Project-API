@@ -1,0 +1,33 @@
+2026-02-15 18:32:22.443 +02:00 [INF] User profile is available. Using 'C:\Users\owner\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-15 18:32:23.209 +02:00 [INF] Now listening on: https://localhost:7279
+2026-02-15 18:32:23.214 +02:00 [INF] Now listening on: http://localhost:5231
+2026-02-15 18:32:23.494 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-15 18:32:23.498 +02:00 [INF] Hosting environment: Development
+2026-02-15 18:32:23.503 +02:00 [INF] Content root path: C:\Users\owner\Desktop\לימודים\יד\אנגולר-API פרויקט\פרויקט\project\project
+2026-02-15 18:32:24.416 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/index.html - null null
+2026-02-15 18:32:25.396 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/swagger-ui-bundle.js - null null
+2026-02-15 18:32:25.411 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/_vs/browserLink - null null
+2026-02-15 18:32:25.396 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/swagger-ui.css - null null
+2026-02-15 18:32:25.413 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-15 18:32:25.514 +02:00 [INF] The file /swagger-ui.css was not modified
+2026-02-15 18:32:25.512 +02:00 [INF] The file /swagger-ui-bundle.js was not modified
+2026-02-15 18:32:25.404 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/swagger-ui-standalone-preset.js - null null
+2026-02-15 18:32:25.549 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/swagger-ui.css - 304 null text/css 153.0629ms
+2026-02-15 18:32:25.583 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/swagger-ui-bundle.js - 304 null text/javascript 187.7613ms
+2026-02-15 18:32:25.492 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/index.html - 200 null text/html;charset=utf-8 1107.2156ms
+2026-02-15 18:32:25.640 +02:00 [INF] The file /swagger-ui-standalone-preset.js was not modified
+2026-02-15 18:32:25.596 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 182.6471ms
+2026-02-15 18:32:25.711 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/swagger-ui-standalone-preset.js - 304 null text/javascript 315.7633ms
+2026-02-15 18:32:25.745 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/_vs/browserLink - 200 null text/javascript; charset=UTF-8 333.7337ms
+2026-02-15 18:32:25.975 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/v1/swagger.json - null null
+2026-02-15 18:32:26.014 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/favicon-32x32.png - null null
+2026-02-15 18:32:26.021 +02:00 [INF] The file /favicon-32x32.png was not modified
+2026-02-15 18:32:26.024 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/favicon-32x32.png - 304 null image/png 11.0987ms
+2026-02-15 18:32:26.124 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 150.0923ms
+2026-02-15 18:32:47.985 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7279/api/Order/addItem - application/json 37
+2026-02-15 18:32:48.020 +02:00 [INF] CORS policy execution failed.
+2026-02-15 18:32:48.027 +02:00 [INF] Request origin https://localhost:7279 does not have permission to access the resource.
+2026-02-15 18:32:48.311 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-02-15 18:32:48.329 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-02-15 18:32:48.337 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7279/api/Order/addItem - 401 0 null 353.1026ms

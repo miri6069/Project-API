@@ -1,0 +1,21 @@
+2026-02-15 18:37 [INF] User profile is available. Using 'C:\Users\owner\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-15 18:37 [INF] Now listening on: https://localhost:7279
+2026-02-15 18:37 [INF] Now listening on: http://localhost:5231
+2026-02-15 18:37 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-15 18:37 [INF] Hosting environment: Development
+2026-02-15 18:37 [INF] Content root path: C:\Users\owner\Desktop\לימודים\יד\אנגולר-API פרויקט\פרויקט\project\project
+2026-02-15 18:37 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/index.html - null null
+2026-02-15 18:37 [INF] Request starting HTTP/2 GET https://localhost:7279/_vs/browserLink - null null
+2026-02-15 18:37 [INF] Request starting HTTP/2 GET https://localhost:7279/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-15 18:37 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/index.html - 200 null text/html;charset=utf-8 1009.6832ms
+2026-02-15 18:37 [INF] Request finished HTTP/2 GET https://localhost:7279/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 134.2029ms
+2026-02-15 18:37 [INF] Request finished HTTP/2 GET https://localhost:7279/_vs/browserLink - 200 null text/javascript; charset=UTF-8 209.6544ms
+2026-02-15 18:37 [INF] Request starting HTTP/2 GET https://localhost:7279/swagger/v1/swagger.json - null null
+2026-02-15 18:37 [INF] Request finished HTTP/2 GET https://localhost:7279/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 126.2446ms
+2026-02-15 18:37 [INF] Request starting HTTP/2 POST https://localhost:7279/api/Order/addItem - application/json 37
+2026-02-15 18:37 [INF] CORS policy execution failed.
+2026-02-15 18:37 [INF] Request origin https://localhost:7279 does not have permission to access the resource.
+2026-02-15 18:37 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-02-15 18:37 [INF] AuthenticationScheme: Bearer was challenged.
+2026-02-15 18:37 [INF] Request finished HTTP/2 POST https://localhost:7279/api/Order/addItem - 401 0 null 338.289ms
